@@ -1,8 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000";
-
+const API_URL = "https://scamshield-qv45.onrender.com";
 export default function App() {
   const [message, setMessage] = useState("");
   const [result, setResult] = useState(null);
